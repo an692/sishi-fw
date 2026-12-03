@@ -21,7 +21,8 @@
         "factory": { "offset": "0x10000", "size": "3072K", "used_kb": 2764 },
         "storage": { "offset": "0x310000", "size": "960K", "used_kb": 862, "type": "spiffs" }
       },
-      "notes": "源码已丢失，仅有二进制；作为回滚基线，严禁用其覆盖旧备份。"
+      "notes": "源码已丢失，仅有二进制；作为回滚基线，严禁用其覆盖旧备份。",
+      "release_asset": "https://github.com/an692/sishi-fw/releases/download/v0.1.0/epd-flash-full.bin"
     }
   ]
 }
