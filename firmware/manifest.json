@@ -1,0 +1,27 @@
+{
+  "_说明": "固件指纹台账。每份入库的 .bin 都要在这里登记，.bin 本身不进 git，作为 Release 附件上传。",
+  "records": [
+    {
+      "id": "baseline-2026-11-29",
+      "kind": "dump",
+      "file": "epd-flash-full.bin",
+      "bytes": 4194304,
+      "sha256": "9c391608bf46a93f628f092cc0bba772a245662e7dfc15d5ea1e0a32414aa657",
+      "captured": "2026-12-03",
+      "source": "设备 flash 全镜像，0 字节缺失",
+      "app": {
+        "project": "epd_frame",
+        "version": "3c940dc-dirty",
+        "idf": "v5.3.5-dirty",
+        "built": "Nov 29 2026 00:15:45"
+      },
+      "partitions": {
+        "nvs": { "offset": "0x9000", "size": "24K" },
+        "phy_init": { "offset": "0xf000", "size": "4K" },
+        "factory": { "offset": "0x10000", "size": "3072K", "used_kb": 2764 },
+        "storage": { "offset": "0x310000", "size": "960K", "used_kb": 862, "type": "spiffs" }
+      },
+      "notes": "源码已丢失，仅有二进制；作为回滚基线，严禁用其覆盖旧备份。"
+    }
+  ]
+}

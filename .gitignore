@@ -1,0 +1,21 @@
+# 忽略规则
+# 二进制固件不入库：走 GitHub Releases 附件，仓库只保留 firmware/manifest.json
+firmware/dumps/
+firmware/releases/
+*.bin
+*.elf
+*.map
+
+# 构建产物
+build/
+.pio/
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# 工具与临时文件
+_tools/
+_tmp/
+*.log
+Thumbs.db
+desktop.ini
